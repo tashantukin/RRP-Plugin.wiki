@@ -1,2 +1,1 @@
-Recommended Retail Price Fields
 Show your consumers how much they’re saving - let merchants display both the original and discounted prices of their items.
